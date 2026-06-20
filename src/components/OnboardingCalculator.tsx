@@ -232,13 +232,13 @@ export function OnboardingCalculator() {
               type="button"
               onClick={() => setCurrentStep((step) => Math.max(0, step - 1))}
               disabled={currentStep === 0}
-              className="rounded-md border border-carbon-line px-4 py-3 text-sm font-semibold text-carbon-muted transition hover:bg-carbon-mist disabled:cursor-not-allowed disabled:opacity-45"
+              className="rounded-md border border-carbon-line px-4 py-3 text-sm font-semibold text-carbon-muted transition hover:bg-carbon-mist disabled:cursor-not-allowed disabled:opacity-45 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-carbon-leaf disabled:focus:ring-carbon-line"
             >
               Back
             </button>
             <button
               type="submit"
-              className="rounded-md bg-carbon-forest px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-carbon-leaf"
+              className="rounded-md bg-carbon-forest px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-carbon-leaf focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-carbon-forest"
             >
               {currentStep === steps.length - 1 ? "View dashboard" : "Continue"}
             </button>

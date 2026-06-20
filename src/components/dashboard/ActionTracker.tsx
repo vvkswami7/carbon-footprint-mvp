@@ -90,7 +90,7 @@ export function ActionTracker() {
         <button
           type="button"
           onClick={resetToday}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-carbon-line text-carbon-muted transition hover:bg-carbon-mist hover:text-carbon-ink"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-carbon-line text-carbon-muted transition hover:bg-carbon-mist hover:text-carbon-ink focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-carbon-leaf"
           aria-label="Reset today's actions"
           title="Reset today's actions"
         >
@@ -98,7 +98,7 @@ export function ActionTracker() {
         </button>
       </div>
 
-      <div className="mt-4 grid grid-cols-2 gap-3">
+      <div className="mt-4 grid grid-cols-2 gap-3" aria-live="polite" aria-atomic="true">
         <div className="rounded-md bg-carbon-mist p-3">
           <p className="text-xs font-medium text-carbon-muted">Saved today</p>
           <p className="mt-1 text-xl font-semibold text-carbon-ink">
@@ -123,7 +123,7 @@ export function ActionTracker() {
               key={action.id}
               type="button"
               onClick={() => toggleAction(action.id)}
-              className={`flex w-full items-center gap-3 rounded-lg border p-3 text-left transition ${
+              className={`flex w-full items-center gap-3 rounded-lg border p-3 text-left transition focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-carbon-leaf ${
                 checked
                   ? "border-carbon-leaf bg-carbon-leaf/10"
                   : "border-carbon-line bg-white hover:bg-carbon-mist"

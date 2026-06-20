@@ -127,6 +127,32 @@ export function CarbonChart() {
               </div>
             </div>
           </div>
+
+          {/* Visually hidden semantic table for screen readers */}
+          <table className="sr-only">
+            <caption>
+              Emissions breakdown by category for {Math.round(baselineTotalKg)} kg CO2e/week
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Category</th>
+                <th scope="col">Emissions (kg CO2e/week)</th>
+                <th scope="col">Percentage</th>
+              </tr>
+            </thead>
+            <tbody>
+              {data.map((item) => {
+                const percent = Math.round((item.value / baselineTotalKg) * 100);
+                return (
+                  <tr key={item.category}>
+                    <td scope="row">{item.name}</td>
+                    <td>{item.value}</td>
+                    <td>{percent}%</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
         </div>
 
         <div className="grid gap-3 lg:w-72">

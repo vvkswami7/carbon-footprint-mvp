@@ -24,7 +24,7 @@ export function DashboardLayout({
   return (
     <div className="min-h-screen bg-carbon-mist text-carbon-ink">
       <aside className="fixed inset-y-0 left-0 hidden w-72 border-r border-carbon-line bg-white px-6 py-7 lg:block">
-        <Link href="/" className="block">
+        <Link href="/" className="block rounded-md focus:outline-none focus:ring-2 focus:ring-inset focus:ring-carbon-leaf">
           <span className="text-xs font-semibold uppercase tracking-[0.18em] text-carbon-leaf">
             Carbon MVP
           </span>
@@ -38,7 +38,7 @@ export function DashboardLayout({
             <Link
               key={item.href}
               href={item.href}
-              className="block rounded-md px-3 py-2 text-sm font-medium text-carbon-muted transition hover:bg-carbon-mist hover:text-carbon-ink"
+              className="block rounded-md px-3 py-2 text-sm font-medium text-carbon-muted transition hover:bg-carbon-mist hover:text-carbon-ink focus:outline-none focus:ring-2 focus:ring-inset focus:ring-carbon-leaf"
             >
               {item.label}
             </Link>
@@ -81,7 +81,7 @@ export function DashboardLayout({
               <Link
                 key={item.href}
                 href={item.href}
-                className="shrink-0 rounded-md px-3 py-2 text-sm font-medium text-carbon-muted hover:bg-carbon-mist hover:text-carbon-ink"
+                className="shrink-0 rounded-md px-3 py-2 text-sm font-medium text-carbon-muted hover:bg-carbon-mist hover:text-carbon-ink focus:outline-none focus:ring-2 focus:ring-inset focus:ring-carbon-leaf"
               >
                 {item.label}
               </Link>

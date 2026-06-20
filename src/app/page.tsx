@@ -62,7 +62,7 @@ export default function Home() {
         <button
           type="button"
           onClick={resetAllData}
-          className="rounded-md border border-carbon-line bg-white px-4 py-2 text-sm font-semibold text-carbon-muted transition hover:bg-carbon-mist hover:text-carbon-ink"
+          className="rounded-md border border-carbon-line bg-white px-4 py-2 text-sm font-semibold text-carbon-muted transition hover:bg-carbon-mist hover:text-carbon-ink focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-carbon-leaf"
         >
           Start over
         </button>
